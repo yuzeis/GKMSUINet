@@ -1,0 +1,81 @@
+{
+ "protocol": "uiobs.v2",
+ "master": {
+  "source": "vertesan/gakumasu-diff",
+  "commit": "928da0de728506cac1e90deeffd4e0f9aa56fa27",
+  "note": "the master the models were trained with and the data files were built from"
+ },
+ "models": {
+  "model/gkms_uinet.onnx": {
+   "name": "Ver2.1-Kummertranen",
+   "rounds": [
+    "H.I.F audition"
+   ],
+   "exam.produce": [
+    "produce-007",
+    "produce-008"
+   ],
+   "exam.step": [
+    "AUDITION_MID1",
+    "AUDITION_MID2",
+    "AUDITION_FINAL"
+   ]
+  },
+  "model/gkms_uinet_2.1hn.onnx": {
+   "name": "Ver2.1hn-Kummertranen",
+   "rounds": [
+    "N.I.A audition",
+    "初 audition",
+    "初 lesson"
+   ],
+   "exam.produce": [
+    "produce-001",
+    "produce-002",
+    "produce-003",
+    "produce-004",
+    "produce-005",
+    "produce-006"
+   ],
+   "exam.step": [
+    "AUDITION_MID1",
+    "AUDITION_MID2",
+    "AUDITION_FINAL",
+    "lesson: ProduceStepType number"
+   ],
+   "lesson": {
+    "exam.types": [],
+    "exam.permil": [
+     0,
+     0,
+     0
+    ],
+    "exam.crit": [
+     0,
+     0,
+     0
+    ],
+    "score cap": "not an input: the model plays for the highest score"
+   }
+  }
+ },
+ "conventions": {
+  "exam.types": "the audition's own schedule, not lengthened for extra turns (the models read the extra turns from limit - len(types); on an extra turn the current colour is unknown to them, as in training)",
+  "Card.u": "the upgrade count in effect, temporary and support upgrades included",
+  "Card.c / Card.g": "[] and leaving the key out are read the same",
+  "Card.p": "read on hand cards only",
+  "full_power_point_add": "send [\"full_power_point_add\", 0, -1] to these two models: in training its value was always 0 and its turns -1 (a reading error on the training side); with the real value (500 permil) 2.1hn played 0.7 % lower on 初 auditions",
+  "exam.step of a lesson": "its ProduceStepType number; every value other than the three audition names is read as one unknown step"
+ },
+ "capacity": {
+  "effects_per_card": 12,
+  "overflow": "a card's effects past the 12th are not read",
+  "hand_position": "hand cards from the 10th on share one position feature",
+  "zones_status_ench": "no limit: every entry is encoded"
+ },
+ "not_read": "fields outside the schema (they are ignored and change nothing), e.g. exam.audition_number, items, trigger_counters, stance_schedule, counters, Card.base_u, Card.instance_id, exam.rules, known",
+ "output": {
+  "action": "one of obs.legal",
+  "probs": "same length and order as obs.legal, each >= 0, sum 1 (a softmax)",
+  "score_quantiles": "the model's estimate of the final score, not a measured result"
+ }
+}

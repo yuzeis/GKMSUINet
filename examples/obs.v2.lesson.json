@@ -1,0 +1,163 @@
+{
+ "v": "uiobs.v2",
+ "exam": {
+  "produce": "produce-001",
+  "step": 1,
+  "plan": 3,
+  "idol": "i_card-jsna-3-017",
+  "types": [],
+  "permil": [
+   0,
+   0,
+   0
+  ],
+  "crit": [
+   0,
+   0,
+   0
+  ],
+  "turn": 5,
+  "limit": 7
+ },
+ "num": {
+  "score": 11,
+  "stamina": 25,
+  "max_stamina": 37,
+  "block": 0,
+  "playable": 1,
+  "plays": 0
+ },
+ "stance": [
+  null,
+  0
+ ],
+ "status": [
+  [
+   "review",
+   4.0,
+   -1
+  ]
+ ],
+ "ench": [
+  [
+   "enchant-p_item_effect_02-3-321-0-enc01",
+   2,
+   -1
+  ]
+ ],
+ "hand": [
+  {
+   "id": "p_card-02-act-0_009",
+   "u": 0,
+   "p": 1
+  },
+  {
+   "id": "p_card-02-act-1_027",
+   "u": 0,
+   "p": 1
+  },
+  {
+   "id": "p_card-02-men-1_006",
+   "u": 1,
+   "p": 1
+  }
+ ],
+ "deck": [
+  {
+   "id": "p_card-00-act-0_002",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-act-1_003",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-men-1_030",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-men-1_030",
+   "u": 0
+  }
+ ],
+ "grave": [
+  {
+   "id": "p_card-00-act-0_001",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-act-0_001",
+   "u": 1
+  },
+  {
+   "id": "p_card-00-act-2_009",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-men-0_003",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-men-0_003",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-act-2_046",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-ido-3_203",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-ido-3_216",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-men-0_011",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-men-0_011",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-men-1_032",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-men-2_050",
+   "u": 0
+  }
+ ],
+ "hold": [],
+ "lost": [],
+ "played": [],
+ "drinks": [
+  "pdrink_02-1-008"
+ ],
+ "legal": [
+  [
+   "play",
+   0
+  ],
+  [
+   "play",
+   1
+  ],
+  [
+   "play",
+   2
+  ],
+  [
+   "drink",
+   0
+  ],
+  [
+   "end"
+  ]
+ ],
+ "timers": [],
+ "costs": [],
+ "pcount": []
+}

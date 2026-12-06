@@ -1,0 +1,178 @@
+[
+ {
+  "model": "model/gkms_uinet.onnx",
+  "obs": "examples/obs.v2.hajime.json",
+  "action": [
+   "play",
+   2
+  ],
+  "probs": [
+   0.315017,
+   0.190019,
+   0.182663,
+   0.309447,
+   0.002854
+  ],
+  "score_quantiles": {
+   "10%": 49358,
+   "25%": 55306,
+   "50%": 62434,
+   "75%": 70000,
+   "90%": 77782
+  }
+ },
+ {
+  "model": "model/gkms_uinet.onnx",
+  "obs": "examples/obs.v2.json",
+  "action": [
+   "drink",
+   0
+  ],
+  "probs": [
+   0.005837,
+   0.140132,
+   0.277478,
+   0.190542,
+   0.385993,
+   1.8e-05
+  ],
+  "score_quantiles": {
+   "10%": 418388,
+   "25%": 487269,
+   "50%": 564846,
+   "75%": 647162,
+   "90%": 725996
+  }
+ },
+ {
+  "model": "model/gkms_uinet.onnx",
+  "obs": "examples/obs.v2.lesson.json",
+  "action": [
+   "drink",
+   0
+  ],
+  "probs": [
+   0.286566,
+   0.291697,
+   0.116574,
+   0.30098,
+   0.004182
+  ],
+  "score_quantiles": {
+   "10%": 12087,
+   "25%": 14029,
+   "50%": 16478,
+   "75%": 19326,
+   "90%": 22238
+  }
+ },
+ {
+  "model": "model/gkms_uinet.onnx",
+  "obs": "examples/obs.v2.nia.json",
+  "action": [
+   "play",
+   1
+  ],
+  "probs": [
+   5.4e-05,
+   0.999857,
+   8.5e-05,
+   4e-06
+  ],
+  "score_quantiles": {
+   "10%": 69828,
+   "25%": 79615,
+   "50%": 90340,
+   "75%": 102477,
+   "90%": 115343
+  }
+ },
+ {
+  "model": "model/gkms_uinet_2.1hn.onnx",
+  "obs": "examples/obs.v2.hajime.json",
+  "action": [
+   "drink",
+   2
+  ],
+  "probs": [
+   0.164263,
+   0.197274,
+   0.19981,
+   0.420066,
+   0.018588
+  ],
+  "score_quantiles": {
+   "10%": 17874,
+   "25%": 20332,
+   "50%": 23257,
+   "75%": 26698,
+   "90%": 29908
+  }
+ },
+ {
+  "model": "model/gkms_uinet_2.1hn.onnx",
+  "obs": "examples/obs.v2.json",
+  "action": [
+   "drink",
+   0
+  ],
+  "probs": [
+   0.003059,
+   0.151507,
+   0.170857,
+   0.187602,
+   0.486925,
+   5e-05
+  ],
+  "score_quantiles": {
+   "10%": 232860,
+   "25%": 268696,
+   "50%": 307363,
+   "75%": 349190,
+   "90%": 390269
+  }
+ },
+ {
+  "model": "model/gkms_uinet_2.1hn.onnx",
+  "obs": "examples/obs.v2.lesson.json",
+  "action": [
+   "play",
+   1
+  ],
+  "probs": [
+   0.228381,
+   0.234679,
+   0.188928,
+   0.224587,
+   0.123425
+  ],
+  "score_quantiles": {
+   "10%": 65,
+   "25%": 75,
+   "50%": 83,
+   "75%": 99,
+   "90%": 111
+  }
+ },
+ {
+  "model": "model/gkms_uinet_2.1hn.onnx",
+  "obs": "examples/obs.v2.nia.json",
+  "action": [
+   "play",
+   1
+  ],
+  "probs": [
+   3.5e-05,
+   0.999917,
+   4.6e-05,
+   2e-06
+  ],
+  "score_quantiles": {
+   "10%": 36710,
+   "25%": 40327,
+   "50%": 44113,
+   "75%": 48875,
+   "90%": 53467
+  }
+ }
+]

@@ -1,0 +1,229 @@
+{
+ "v": "uiobs.v2",
+ "exam": {
+  "produce": "produce-004",
+  "step": "AUDITION_MID2",
+  "plan": 3,
+  "idol": "i_card-hmsz-3-018",
+  "types": [
+   1,
+   1,
+   2,
+   1,
+   3,
+   1,
+   1,
+   2,
+   3,
+   2,
+   3,
+   1
+  ],
+  "permil": [
+   14360,
+   6590,
+   9810
+  ],
+  "crit": [
+   737,
+   295,
+   442
+  ],
+  "turn": 2,
+  "limit": 12
+ },
+ "num": {
+  "score": 187,
+  "stamina": 31,
+  "max_stamina": 42,
+  "block": 13,
+  "playable": 1,
+  "plays": 0
+ },
+ "stance": [
+  null,
+  0
+ ],
+ "status": [
+  [
+   "review",
+   13.0,
+   -1
+  ],
+  [
+   "aggressive",
+   6.0,
+   -1
+  ],
+  [
+   "anti_debuff",
+   2.0,
+   -1
+  ]
+ ],
+ "ench": [
+  [
+   "enchant-p_item_effect_02-3-336-0-enc01",
+   -1,
+   -1
+  ],
+  [
+   "enchant-p_item_effect_00-3-011-0-enc01",
+   -1,
+   -1
+  ],
+  [
+   "enchant-p_item_effect_02-3-137-0-enc01",
+   1,
+   -1
+  ],
+  [
+   "enchant-p_exam_gimmick-produce_004-2-3-exam_review_01-enc01",
+   -1,
+   -1
+  ],
+  [
+   "enchant-pdrink_02-3-006-enc01",
+   -1,
+   -1
+  ]
+ ],
+ "hand": [
+  {
+   "id": "p_card-02-act-0_009",
+   "u": 2,
+   "p": 1
+  },
+  {
+   "id": "p_card-02-men-3_042",
+   "u": 2,
+   "p": 1
+  },
+  {
+   "id": "p_card-02-act-3_001",
+   "u": 1,
+   "p": 1
+  }
+ ],
+ "deck": [
+  {
+   "id": "p_card-00-act-0_001",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-act-0_001",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-men-0_003",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-men-0_003",
+   "u": 0
+  },
+  {
+   "id": "p_card-00-sup-3_088",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-act-1_027",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-act-2_046",
+   "u": 0
+  },
+  {
+   "id": "p_card-02-act-2_046",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-act-2_048",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-ido-3_208",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-ido-3_221",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-men-0_011",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-men-2_050",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-men-2_050",
+   "u": 1
+  },
+  {
+   "id": "p_card-02-men-3_002",
+   "u": 0
+  }
+ ],
+ "grave": [
+  {
+   "id": "p_card-02-men-2_058",
+   "u": 1,
+   "c": [
+    [
+     "p_card_custom-070-g_effect-initial_add",
+     1
+    ],
+    [
+     "p_card_custom-020-g_effect-cost_reduce-2",
+     1
+    ]
+   ]
+  }
+ ],
+ "hold": [],
+ "lost": [
+  {
+   "id": "p_card-00-men-3_003",
+   "u": 1
+  },
+  {
+   "id": "p_card-00-men-3_003",
+   "u": 1,
+   "c": [
+    [
+     "p_card_custom-070-g_effect-block_add-9",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "p_card-02-men-3_043",
+   "u": 1
+  }
+ ],
+ "played": [],
+ "drinks": [],
+ "legal": [
+  [
+   "play",
+   0
+  ],
+  [
+   "play",
+   1
+  ],
+  [
+   "play",
+   2
+  ],
+  [
+   "end"
+  ]
+ ],
+ "timers": [],
+ "costs": [],
+ "pcount": []
+}

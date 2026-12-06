@@ -254,7 +254,8 @@
               "lesson_buff_gain_fix",
               "aggressive_gain_fix",
               "parameter_buff_gain_fix",
-              "enthusiastic_gain_permil"
+              "enthusiastic_gain_permil",
+              "full_power_point_gain_permil"
             ]
           },
           {
